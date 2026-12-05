@@ -1,0 +1,3 @@
+# LF everywhere, Windows checkouts included: test/dist.test.ts compares dist/cli.js byte for byte
+# with a fresh build, and CRLF sources would also change the strings the build bundles.
+* text=auto eol=lf

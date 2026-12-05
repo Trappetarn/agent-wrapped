@@ -1,0 +1,10 @@
+{
+  "name": "agent-wrapped",
+  "version": "0.1.0",
+  "description": "Your AI agents' year, Wrapped. Reads Claude Code, Codex and Cursor history on your laptop and opens a report.",
+  "author": {
+    "name": "Runa"
+  },
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
+}

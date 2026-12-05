@@ -1,0 +1,15 @@
+{
+  "name": "agent-wrapped",
+  "description": "Agent Wrapped: your AI coding agents' year, Wrapped. Reads Claude Code, Codex and Cursor history on your laptop.",
+  "owner": {
+    "name": "Runa",
+    "url": "https://runa-website.trappetarn.workers.dev"
+  },
+  "plugins": [
+    {
+      "name": "agent-wrapped",
+      "source": "./plugin",
+      "description": "Your AI agents' year, Wrapped. Adds /wrapped."
+    }
+  ]
+}
