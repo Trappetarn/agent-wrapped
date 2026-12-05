@@ -59,7 +59,7 @@ The one other file it can write is `~/.claude/settings.json`, and only when you 
 
 Only what you share yourself: the card image you pick and a short line of text, posted from your own account. The report page loads no script, font or frame from another site.
 
-"Talk agent safety with us" is a plain link to the [Agent Wrapped website](https://agent-wrapped.trappetarn.workers.dev/#teams), where you can book a call. Nothing from your report goes with it. The server for the report binds to `127.0.0.1` only.
+"Talk agent safety with us" is a plain link to the [Agent Wrapped website](https://agent-wrapped.trappetarn.workers.dev/#teams), where you can get in touch with us to talk about agent safety. We would love to learn what is top of mind for people building and managing agents (no sales pitch). Nothing from your report goes with it. The server for the report binds to `127.0.0.1` only.
 
 ## License
 
