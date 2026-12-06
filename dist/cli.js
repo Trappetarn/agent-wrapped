@@ -1715,7 +1715,7 @@ function buildCards(w) {
   const tagline = "In " + (agent?.name ?? "your agent") + " we trust. In “don’t ask again”, we don’t.";
   const ranked = (header, r) => r.length ? [{ header, items: r.map((x) => ({ text: clean(x.name), note: num(x.count) })) }] : [];
   const common = { tagline };
-  const top5Lists = [...ranked("TOP COMMANDS", w.topCommands), ...ranked("TOP CONNECTORS", w.topConnectors)];
+  const top5Lists = [...ranked("TOP TOOLS", w.topTools), ...ranked("TOP CONNECTORS", w.topConnectors)];
   const top5 = {
     ...common,
     id: "top5",
