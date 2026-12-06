@@ -15,6 +15,8 @@ Or, for Claude Code only, as a plugin:
 /wrapped
 ```
 
+Type these in Claude Code in a terminal. In the Claude desktop app, `/plugin` opens the plugin settings and drops the rest of the line, so use the `npx` command above there.
+
 The one-step install needs Claude Code 2.1.275 or newer. On older versions:
 
 ```
